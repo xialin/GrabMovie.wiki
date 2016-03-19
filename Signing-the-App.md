@@ -37,7 +37,7 @@ android {
 * Invoke the `assembleRelease` build task from Android Studio.
 * The package in app/build/apk/app-release.apk is now signed with your release key.
 
-##### NOTE: you can use the keystore and private key generated via Android Studio in above section.
+##### NOTE: you can use the keystore and private key generated in above section.
 
 ### Best Practice:
 It is a bad idea to include password in configs. This would appear in the version control system.

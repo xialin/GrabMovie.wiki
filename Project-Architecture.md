@@ -29,7 +29,7 @@ com.example
 
 
 ### Resources
-Best practices for organising resources are documented here: https://github.com/futurice/android-best-practices#resources
+
 #### layout XMLs
 * Naming pattern: `type_foo_bar.xml` e.g. `activity_main.xml`
 * [Optimize layout hierarchies](http://developer.android.com/training/improving-layouts/optimizing-layout.html) and avoid too many nested layouts
@@ -116,3 +116,6 @@ Don't write string values in all uppercase. Stick to normal text conventions (e.
 ```
 <string name="error.message.call">Call failed</string>
 ```
+
+### References:
+https://github.com/futurice/android-best-practices#resources

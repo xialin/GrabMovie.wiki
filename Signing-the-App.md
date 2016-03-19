@@ -72,3 +72,7 @@ signingConfigs {
     }
 }
 ```
+
+#### References
+http://developer.android.com/tools/publishing/app-signing.html
+https://github.com/futurice/android-best-practices#gradle-configuration
